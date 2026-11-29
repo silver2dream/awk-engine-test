@@ -2,6 +2,12 @@ package rally
 
 import "testing"
 
+func TestTiebreakAt(t *testing.T) {
+	if TiebreakAt != 6 {
+		t.Errorf("TiebreakAt = %d, want 6", TiebreakAt)
+	}
+}
+
 func TestTiebreakGame(t *testing.T) {
 	tests := []struct {
 		name           string
