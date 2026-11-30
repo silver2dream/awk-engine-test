@@ -54,7 +54,7 @@ engine:
   # What a ticket's agents (lane_*) and a run's (run_*) may spend: dollars
   # of the costs reported, and minutes. 0 is no bound.
   budget:
-    lane_minutes: 1
+    run_usd: 0.01
 
 review:
   # The score out of 10 a review has to give before a pull request is merged,
