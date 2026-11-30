@@ -51,9 +51,13 @@ engine:
   # How many steps run at once: Workers that write, the review, the
   # resolution.
   max_parallel: 1
+  # A lane sent back to its Worker more often than this is paused (the
+  # anomaly rules; 0 turns one off).
+  anomalies:
+    rounds: 1
 
 review:
   # The score out of 10 a review has to give before a pull request is merged,
   # and how it is merged: squash, merge or rebase.
-  score_threshold: 7
+  score_threshold: 10
   merge_strategy: squash
