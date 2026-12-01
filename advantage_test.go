@@ -12,6 +12,7 @@ func TestAdvantage(t *testing.T) {
 		{name: "first leads", a: 4, b: 3, want: "advantage first"},
 		{name: "second leads", a: 3, b: 4, want: "advantage second"},
 		{name: "later deuce", a: 5, b: 5, want: "deuce"},
+		{name: "second leads after another deuce", a: 5, b: 6, want: "advantage second"},
 		{name: "before deuce", a: 3, b: 2, want: ""},
 		{name: "game won", a: 5, b: 3, want: ""},
 		{name: "negative points", a: -1, b: 3, want: ""},
