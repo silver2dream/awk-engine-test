@@ -24,3 +24,11 @@ func TestServeSide(t *testing.T) {
 		})
 	}
 }
+
+func TestIsAdSide(t *testing.T) {
+	for points, want := range []bool{false, true, false, true} {
+		if got := IsAdSide(points); got != want {
+			t.Errorf("IsAdSide(%d) = %v, want %v", points, got, want)
+		}
+	}
+}

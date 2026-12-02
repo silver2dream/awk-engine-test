@@ -8,3 +8,9 @@ func ServeSide(pointsPlayed int) string {
 	}
 	return "ad"
 }
+
+// IsAdSide reports whether the next serve of a game is from the ad court:
+// after an odd number of points played.
+func IsAdSide(pointsPlayed int) bool {
+	return ServeSide(pointsPlayed) == "ad"
+}
