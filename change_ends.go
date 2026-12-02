@@ -5,3 +5,12 @@ package rally
 func ChangeEnds(gamesPlayed int) bool {
 	return gamesPlayed%2 == 1
 }
+
+// GamesToChange is how many more games are played before players next
+// change ends: one after an even number of games, two after an odd one.
+func GamesToChange(gamesPlayed int) int {
+	if ChangeEnds(gamesPlayed) {
+		return 2
+	}
+	return 1
+}

@@ -25,3 +25,11 @@ func TestChangeEnds(t *testing.T) {
 		})
 	}
 }
+
+func TestGamesToChange(t *testing.T) {
+	for games, want := range []int{1, 2, 1, 2} {
+		if got := GamesToChange(games); got != want {
+			t.Errorf("GamesToChange(%d) = %d, want %d", games, got, want)
+		}
+	}
+}
