@@ -57,3 +57,6 @@ review:
   # and how it is merged: squash, merge or rebase.
   score_threshold: 7
   merge_strategy: squash
+
+# The agents run in containers: the reviewer and the resolver from 3.3a.
+isolation: container
