@@ -14,3 +14,8 @@ func ServeSide(pointsPlayed int) string {
 func IsAdSide(pointsPlayed int) bool {
 	return ServeSide(pointsPlayed) == "ad"
 }
+
+// IsDeuceSide reports whether the next serve in a game is from the deuce court.
+func IsDeuceSide(pointsPlayed int) bool {
+	return ServeSide(pointsPlayed) == "deuce"
+}
