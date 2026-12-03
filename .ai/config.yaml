@@ -45,7 +45,7 @@ rules:
 
 worker:
   # Who writes the code: codex or claude-code.
-  backend: codex
+  backend: claude-code
 
 engine:
   # How many steps run at once: Workers that write, the review, the
