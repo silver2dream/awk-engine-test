@@ -61,5 +61,3 @@ review:
   score_threshold: 7
   merge_strategy: squash
 
-# The agents run on this computer (3.3d-a: the engine's implementer in host mode).
-isolation: host
