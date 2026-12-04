@@ -45,7 +45,7 @@ rules:
 
 worker:
   # Who writes the code: codex or claude-code.
-  backend: claude-code
+  backend: codex
 
 engine:
   # How many steps run at once: Workers that write, the review, the
@@ -58,5 +58,5 @@ review:
   score_threshold: 7
   merge_strategy: squash
 
-# The agents run in containers: the reviewer and the resolver from 3.3a.
-isolation: container
+# The agents run on this computer (3.3d-a: the engine's implementer in host mode).
+isolation: host
