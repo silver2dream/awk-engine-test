@@ -64,5 +64,4 @@ review:
   # the engine runs them, and the review's comment says what came of them.
   jittest:
     enabled: true
-    max_tests: 2
 
