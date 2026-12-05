@@ -60,4 +60,9 @@ review:
   # and how it is merged: squash, merge or rebase.
   score_threshold: 7
   merge_strategy: squash
+  # Before the review, another agent (the tester) writes tests of the change;
+  # the engine runs them, and the review's comment says what came of them.
+  jittest:
+    enabled: true
+    max_tests: 2
 
