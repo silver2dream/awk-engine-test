@@ -65,3 +65,14 @@ review:
   jittest:
     enabled: true
 
+guardrails:
+  # What a change adds to the game's text is read before its review; a change
+  # with a place the moderator points at waits for the owner's approval.
+  moderation:
+    paths: ["text/**"]
+    action: block
+    policy: "No real brands, and no real players' names: the game's players are made up."
+  # What a run writes to GitHub is read for names too, which are masked.
+  personal_data:
+    reader: judge
+
