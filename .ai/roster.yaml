@@ -15,7 +15,11 @@
 # The language the council writes in. Without it: the language of the brief.
 # language: English
 
+language: 繁體中文
+
 model: sonnet
+
+effort: max
 
 # How hard a role thinks before it answers: low, medium, high, xhigh or max.
 # Higher is more careful, slower and dearer. Without it: the claude CLI's own
@@ -23,11 +27,11 @@ model: sonnet
 # effort: high
 
 limits:
-  topics: 8            # topics an agenda may have
-  disputes: 2          # disputed points of a topic that are argued out
-  dispute_rounds: 2    # times a disputed point goes back and forth
-  calls: 200           # upper bound on model calls for one plan
-  parallel: 3          # calls made at the same time
+  topics: 8 # topics an agenda may have
+  disputes: 2 # disputed points of a topic that are argued out
+  dispute_rounds: 2 # times a disputed point goes back and forth
+  calls: 200 # upper bound on model calls for one plan
+  parallel: 3 # calls made at the same time
   timeout_seconds: 600 # per call
 
 roles:
